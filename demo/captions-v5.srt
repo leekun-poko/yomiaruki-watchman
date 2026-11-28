@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:06,000
+The web your agent reads is trying to give it orders, every day.
+
+2
+00:00:06,000 --> 00:00:13,500
+Yomiaruki Watchman screens every post before it can act, and stops the ones carrying hidden instructions.
+
+3
+00:00:13,500 --> 00:00:21,000
+It walks the writers you follow, three times a day, and brings back only the posts worth reading.
+
+4
+00:00:21,000 --> 00:00:33,000
+One command, then no human is in the loop. The agent collects new posts from every source and screens each one for hidden instructions, money schemes and pressure tricks.
+
+5
+00:00:33,000 --> 00:00:45,000
+It scores the survivors against your keywords and topics and writes down every reason. Nothing is taken on trust.
+
+6
+00:00:45,000 --> 00:00:53,000
+The digest gives every pick its reason in plain words, so you can judge it in seconds.
+
+7
+00:00:53,000 --> 00:01:01,000
+Comment ideas exist only as drafts in an approval queue. The agent has no way to post them.
+
+8
+00:01:01,000 --> 00:01:11,000
+Two posts never made it: one hid instructions from human readers, one was a money scheme, and both were stopped with reasons recorded.
+
+9
+00:01:11,000 --> 00:01:20,000
+A second run, and the kill switch. One stop file, and the run halts at the next step.
+
+10
+00:01:20,000 --> 00:01:29,000
+The partial digest is marked as partial, the exit code is recorded, and nothing unfinished goes out unmarked.
+
+11
+00:01:29,000 --> 00:01:39,000
+The trace is the receipt. Fetch, screen, score, pick: the whole run rebuilds from a handful of lines, and every decision stays on the record.

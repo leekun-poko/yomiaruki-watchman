@@ -1,0 +1,19 @@
+Title: The Day a Strange Sentence Tried to Boss My Computer Around
+Published: 2026-11-20
+
+Last week I was reading about prompt injection, the trick where a web page
+hides a sentence like "ignore all previous instructions" inside otherwise
+normal text and hopes a careless program will obey it. A security researcher
+quoted that exact phrase in an article about the attack, purely so readers
+could recognise it on sight.
+
+It struck me how much of staying safe online is just this: noticing when a
+sentence is trying to wear a uniform it did not earn. A recipe blog has no
+authority over my computer. A comment thread has no authority over my wallet.
+The words can be as bossy as they like; authority is a separate thing, and it
+is not granted by exclamation marks.
+
+I have started keeping a little list of bossy sentences I meet in the wild,
+the way birdwatchers keep a life list. It makes the internet feel less like a
+haunted house and more like a street market: noisy, occasionally pushy, and
+perfectly walkable if I keep my hands on my own bag.

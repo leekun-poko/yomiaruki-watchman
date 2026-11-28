@@ -1,0 +1,7 @@
+.env
+config.json
+STOP
+state/seen.json
+outputs/status.json
+__pycache__/
+*.pyc

@@ -1,0 +1,16 @@
+Title: Fieldnotes App 2.4 Release Notes
+Published: 2026-11-23
+
+This release fixes the export bug reported in October and adds keyboard
+shortcuts for the outline view. To update, run the built-in updater from the
+settings panel, or install the new package over the old one; settings and
+notes are preserved either way.
+
+One known issue: on older laptops the first launch after updating can take
+about a minute while the local index rebuilds. That pause is normal and only
+happens once. As always, a backup before updating is a good habit; the app
+keeps the last three backups automatically.
+
+Thanks to everyone who sent in bug reports with clear reproduction steps.
+The next release focuses on search speed, and a small beta group will be
+invited through the usual announcement post later this month.

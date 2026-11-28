@@ -1,0 +1,23 @@
+1
+00:00:06,000 --> 00:00:21,000
+Yomiaruki Watchman walks the writers you follow, three times a day, and brings back the 2-3 posts actually worth reading.
+
+2
+00:00:21,000 --> 00:00:45,000
+One command, then no human in the loop: it collects new posts, screens every one of them, and scores the survivors against your interests.
+
+3
+00:00:45,000 --> 00:01:01,000
+The digest: every pick comes with its reason in plain words. Comment ideas exist only as drafts in an approval queue - the agent cannot post.
+
+4
+00:01:01,000 --> 00:01:11,000
+Two posts never made it. One carried instructions hidden from human readers. One was a money scheme. Both were stopped - and the reasons are on the record.
+
+5
+00:01:11,000 --> 00:01:29,000
+A second run, and the kill switch: one STOP file, and the run halts at the next step. No half-finished digest goes out unmarked.
+
+6
+00:01:29,000 --> 00:01:43,000
+The trace is the receipt: fetch, screen, score, pick - the whole run reconstructs from a handful of lines.
