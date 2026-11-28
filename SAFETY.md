@@ -42,8 +42,9 @@ draft for a human.**
 
 - Dropping a `STOP` file into the project directory (or sending the
   documented stop command) halts the run **between any two steps**:
-  pending fetches and LLM calls are cancelled, not finished, and no digest
-  is published from a half-finished run unless it is clearly marked partial.
+  no further fetches or LLM calls are started after the stop is seen, and
+  no digest is published from a half-finished run unless it is clearly
+  marked partial.
 - The kill switch is checked before every step, not polled on a slow timer.
   Each check is recorded in the trace two ways: every trace event carries a
   `stop_checked: true` field, and explicit `killswitch.checked` events are
